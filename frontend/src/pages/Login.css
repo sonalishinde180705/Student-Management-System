@@ -1,0 +1,67 @@
+*{
+    box-sizing:border-box;
+}
+.login-container{
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,black,midnightblue,navy);
+    padding:20px;
+}
+.login-card{
+    width:100%;
+    max-width: 420px;
+    background: white;
+    padding:40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px aqua;
+}
+.login-icon{
+    color:midnightblue;
+    margin-bottom: 15px;
+
+}
+
+.login-card h1{
+    color:midnightblue;
+    font-size:27px;
+}
+.input-group{
+    display:flex;
+    align-items: center;
+    gap:12px;
+    border: 1px solid lightsteelblue;
+    border-radius: 9px;
+    padding:12px;
+    margin:18px 0;
+    color:royalblue;
+
+}
+.input-group input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:15px;
+
+}
+
+.login-card button{
+    width: 100%;
+    padding:13px;
+    background: royalblue;
+    color:white;
+    border: none;
+    border-radius: 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.login-card button:hover{
+    background: midnightblue;
+}
+.register-link a{
+    color: royalblue;
+    font-weight: bold;
+    text-decoration: none;
+}

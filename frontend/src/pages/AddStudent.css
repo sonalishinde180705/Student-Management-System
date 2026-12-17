@@ -1,0 +1,57 @@
+.add-student-container,
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, black, midnightblue, navy);
+}
+
+.add-student-card,
+.register-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px;
+    border-radius: 18px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.add-student-icon,
+.register-icon {
+    color: midnightblue;
+}
+
+.add-student-card form,
+.register-card form {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.add-student-card input,
+.register-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid lightsteelblue;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.add-student-card button,
+.register-card button {
+    padding: 12px;
+    color: white;
+    background: royalblue;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.register-card .login-link a {
+    color: royalblue;
+    font-weight: bold;
+    text-decoration: none;
+}
